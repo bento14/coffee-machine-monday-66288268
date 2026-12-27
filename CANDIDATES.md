@@ -97,7 +97,13 @@ clever-over-clear; 11/15 appliance-generic.
 Winner (second pass, in main.py):
 I'm metering steam drip by drip because Monday took your weekend, and I refuse to enable it.
 
-## 3x file review (filled after build/verify below)
-Review 1 compliance vs criteria/rules: see FINISHER verification.
-Review 2 entry-file contents: see FINISHER verification.
-Review 3 package README/LICENSE/badges: see FINISHER verification.
+## 3x file review (done after build, before finisher)
+Review 1 compliance vs criteria/rules: free verified (RULES + fee show
+no_entry_fee); main.py at root; writes /output/entry.txt only; 92 chars
+<=160, one line, UTF-8, non-blank — gate PASS locally and from fresh clone.
+Review 2 entry-file contents: main.py hand-written, second editing pass
+applied (steam drip by drip / cut filler); no network, no secrets, stdlib.
+Review 3 package README/LICENSE/badges: MIT LICENSE present; README has
+make.fun/rank/reward/License/Python badges + competition link; char count
+corrected 95->92 after measurement; gh-about PATCH/TOPICS 200; fresh clone
+cmp OK all 4 files, clone run GATE PASS.
